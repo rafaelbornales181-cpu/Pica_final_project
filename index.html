@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" class="motion-safe:scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rafael Pica | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-ink: #12263f;
+      --font-display: "Bricolage Grotesque", sans-serif;
+      --font-sans: "Figtree", sans-serif;
+      --font-hand: "Caveat", cursive;
+    }
+    @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    .hero-in   { animation: rise .7s ease-out both; }
+    .hero-in-2 { animation: rise .7s .15s ease-out both; }
+    @media (prefers-reduced-motion: reduce) { .hero-in, .hero-in-2 { animation: none; } }
+  </style>
+</head>
+<body class="font-sans text-ink antialiased">
+
+  <header class="sticky top-0 z-50 border-b border-ink/10 bg-blue-300/90 backdrop-blur">
+    <nav class="mx-auto flex h-20 max-w-5xl items-center justify-between gap-4 px-4" aria-label="Main">
+      <a href="#Home" class="font-display text-2xl font-extrabold border rounded-full p-2">RP</a>
+      <div class="flex items-center gap-1 overflow-x-auto md:gap-3">
+        <a class="rounded-2xl border border-transparent px-3 py-2 text-lg font-semibold whitespace-nowrap hover:border-ink/30 hover:bg-blue-400 focus-visible:outline-2 focus-visible:outline-ink" href="#Home">Home</a>
+        <a class="rounded-2xl border border-transparent px-3 py-2 text-lg font-semibold whitespace-nowrap hover:border-ink/30 hover:bg-blue-400 focus-visible:outline-2 focus-visible:outline-ink" href="#Aboutme">About me</a>
+        <a class="rounded-2xl border border-transparent px-3 py-2 text-lg font-semibold whitespace-nowrap hover:border-ink/30 hover:bg-blue-400 focus-visible:outline-2 focus-visible:outline-ink" href="#Expertise">Expertise</a>
+        <a class="rounded-2xl border border-transparent px-3 py-2 text-lg font-semibold whitespace-nowrap hover:border-ink/30 hover:bg-blue-400 focus-visible:outline-2 focus-visible:outline-ink" href="#Projects">Projects</a>
+        <a class="rounded-2xl border border-transparent px-3 py-2 text-lg font-semibold whitespace-nowrap hover:border-ink/30 hover:bg-blue-400 focus-visible:outline-2 focus-visible:outline-ink" href="#Journey">Journey</a>
+        <a class="rounded-2xl border border-transparent px-3 py-2 text-lg font-semibold whitespace-nowrap hover:border-ink/30 hover:bg-blue-400 focus-visible:outline-2 focus-visible:outline-ink" href="#Contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="Home" class="scroll-mt-20 flex min-h-[calc(100vh-5rem)] items-center bg-blue-50 px-6 py-16">
+      <div class="mx-auto grid w-full max-w-5xl items-center gap-12 md:grid-cols-2">
+        <div class="hero-in">
+          <p class="inline-block rounded-full bg-amber-400 px-4 py-1 text-sm font-semibold">Hi, I'm glad you're here</p>
+          <h1 class="mt-5 font-display text-5xl font-extrabold leading-tight md:text-6xl">
+            I'm <span class="text-blue-600">Rafael Pica</span>, a student who builds for tomorrow's web.
+          </h1>
+          <p class="mt-6 max-w-lg text-lg leading-relaxed text-slate-600">
+            I'm learning to turn my ideas into working websites. Take a look at what I've studied, what I've built, and where I'm headed.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#Projects" class="rounded-full bg-blue-600 px-6 py-3 font-semibold text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">See my projects</a>
+            <a href="#Contact" class="rounded-full border-2 border-slate-800 px-6 py-3 font-semibold hover:bg-slate-800 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="hero-in-2 mx-auto w-64 max-w-xs md:w-full">
+          <div class="relative">
+            <div class="absolute inset-0 translate-x-4 translate-y-4 rounded-4xl bg-blue-600"></div>
+            <div class="relative flex aspect-square rotate-2 items-center justify-center overflow-hidden rounded-4xl border-4 border-slate-800 bg-blue-200">
+              <img src="photos/rafael.jpg" alt="Rafael Pica" class="h-full w-full object-cover">
+            </div>
+          </div>
+          <p class="font-hand mt-8 -rotate-3 text-center text-3xl text-blue-700">that's me, hi! 👋</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="Video" class="scroll-mt-20 bg-blue-100 px-6 py-24">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="font-display text-4xl font-extrabold">Video</h2>
+        <div class="mt-3 h-1.5 w-16 rounded-full bg-amber-400"></div>
+        <p class="mt-6 max-w-prose text-lg text-slate-600">A short introduction video about me and what I'm building.</p>
+
+        <video class="mt-10 aspect-video w-full rounded-4xl border-2 border-blue-800 bg-black" controls playsinline preload="metadata" poster="photos/video-poster.jpg">
+          <source src="videos/intro.mp4" type="video/mp4">
+          Your browser can't play this video. <a class="underline" href="videos/intro.mp4">Download it instead</a>.
+        </video>
+      </div>
+    </section>
+
+
+    <section id="Aboutme" class="scroll-mt-20 bg-white px-6 py-24">
+      <div class="mx-auto grid max-w-5xl gap-12 md:grid-cols-5">
+        <div class="md:col-span-3">
+          <h2 class="font-display text-4xl font-extrabold">About me</h2>
+          <div class="mt-3 h-1.5 w-16 rounded-full bg-amber-400"></div>
+          <p class="mt-8 max-w-prose text-lg leading-relaxed text-slate-600">
+            I'm a student from Capiz who got hooked on making things for the web. I like the moment when a blank page turns into something people can click, read, and use.
+          </p>
+          <p class="mt-4 max-w-prose text-lg leading-relaxed text-slate-600">
+            Right now I'm building my skills in HTML, CSS, Tailwind, and Django, one small project at a time. My goal is to build real websites for real people.
+          </p>
+        </div>
+
+        <dl class="md:col-span-2 divide-y divide-ink/10 rounded-3xl border-2 border-ink bg-blue-100 px-6">
+          <div class="py-4"><dt class="text-sm text-slate-500">Studying</dt><dd class="font-semibold">Bachelor of Science in Information Technology</dd></div>
+          <div class="py-4"><dt class="text-sm text-slate-500">School</dt><dd class="font-semibold">Filamer Christian University</dd></div>
+          <div class="py-4"><dt class="text-sm text-slate-500">Currently learning</dt><dd class="font-semibold">Tailwind CSS and Django</dd></div>
+          <div class="py-4"><dt class="text-sm text-slate-500">Based in</dt><dd class="font-semibold">Capiz, Western Visayas</dd></div>
+        </dl>
+      </div>
+    </section>
+
+
+    <section id="Expertise" class="scroll-mt-20 bg-blue-100 px-6 py-24">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="font-display text-4xl font-extrabold">Expertise</h2>
+        <div class="mt-3 h-1.5 w-16 rounded-full bg-amber-400"></div>
+        <p class="mt-6 max-w-prose text-lg text-slate-600">My Proggress for each Language I want to use.</p>
+
+        <ul class="mt-10 grid gap-4 md:grid-cols-2">
+          <li class="rounded-3xl bg-white p-6">
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="font-display text-xl font-semibold">HTML and CSS</h3>
+              <span class="rounded-full bg-amber-100 px-3 py-1 text-sm font-semibold text-amber-800">In progress</span>
+            </div>
+            <p class="mt-2 text-slate-600">Page structure, forms, flexbox, and grid.</p>
+            <div class="mt-5 h-2 rounded-full bg-slate-100" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="HTML and CSS progress"><div class="h-2 w-[80%] rounded-full bg-blue-600"></div></div>
+          </li>
+          <li class="rounded-3xl bg-white p-6">
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="font-display text-xl font-semibold">Tailwind CSS</h3>
+              <span class="rounded-full bg-amber-100 px-3 py-1 text-sm font-semibold text-amber-800">In progress</span>
+            </div>
+            <p class="mt-2 text-slate-600">Utility classes, responsive layouts, and themes.</p>
+            <div class="mt-5 h-2 rounded-full bg-slate-100" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Tailwind CSS progress"><div class="h-2 w-[50%] rounded-full bg-blue-600"></div></div>
+          </li>
+          <li class="rounded-3xl bg-white p-6">
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="font-display text-xl font-semibold">JavaScript</h3>
+              <span class="rounded-full bg-amber-100 px-3 py-1 text-sm font-semibold text-amber-800">In progress</span>
+            </div>
+            <p class="mt-2 text-slate-600">Variables, functions, and working with the DOM.</p>
+            <div class="mt-5 h-2 rounded-full bg-slate-100" role="progressbar" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript progress"><div class="h-2 w-[30%] rounded-full bg-blue-600"></div></div>
+          </li>
+          <li class="rounded-3xl bg-white p-6">
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="font-display text-xl font-semibold">Django</h3>
+              <span class="rounded-full bg-slate-100 px-3 py-1 text-sm font-semibold text-slate-700">Just started</span>
+            </div>
+            <p class="mt-2 text-slate-600">Templates, views, and building full websites with Python.</p>
+            <div class="mt-5 h-2 rounded-full bg-slate-100" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100" aria-label="Django progress"><div class="h-2 w-[10%] rounded-full bg-blue-600"></div></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section id="Projects" class="scroll-mt-20 bg-white px-6 py-24">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="font-display text-4xl font-extrabold">Projects</h2>
+        <div class="mt-3 h-1.5 w-16 rounded-full bg-amber-400"></div>
+
+        <article class="mt-10 grid overflow-hidden rounded-4xl border-2 border-blue-800 md:grid-cols-2">
+          <div class="flex min-h-56 items-center justify-center bg-blue-600 p-8">
+            <p class="font-display text-6xl font-extrabold text-white">RP</p>
+          </div>
+          <div class="p-8">
+            <h3 class="font-display text-2xl font-semibold">My portfolio website</h3>
+            <p class="mt-3 text-slate-600">The site you're on now. Built with HTML and Tailwind CSS, and growing as I learn.</p>
+            <ul class="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
+              <li class="rounded-full bg-blue-100 px-3 py-1">HTML</li>
+              <li class="rounded-full bg-blue-100 px-3 py-1">Tailwind CSS</li>
+            </ul>
+            <a href="#Home" class="mt-6 inline-block rounded-full bg-blue-500 px-5 py-2 font-semibold text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">View project</a>
+          </div>
+        </article>
+
+        <div class="mt-6 grid gap-6 md:grid-cols-2">
+          <article class="rounded-3xl bg-blue-50 p-6">
+            <h3 class="font-display text-xl font-semibold">Pica Business Card</h3>
+            <p class="mt-2 text-slate-600">A card forged in HTML and CSS, because a first impression is your strongest technique.</p>
+            <ul class="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
+              <li class="rounded-full bg-blue-100 px-3 py-1">HTML</li>
+              <li class="rounded-full bg-blue-100 px-3 py-1">CSS</li>
+            </ul>
+            <a href="https://pica-portfolio.vercel.app/" class="mt-6 inline-block rounded-full bg-blue-500 px-5 py-2 font-semibold text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">View project</a>
+          </article>
+
+          <article class="rounded-3xl border-2 border-dashed border-blue-300 bg-blue-50 p-6">
+            <h3 class="font-display text-xl font-semibold">Next project: coming soon</h3>
+            <p class="mt-2 text-slate-600">I'm planning a small Django website. Check back after I finish learning templates and views.</p>
+            <ul class="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
+              <li class="rounded-full bg-blue-100 px-3 py-1">Django</li>
+              <li class="rounded-full bg-blue-100 px-3 py-1">Tailwind CSS</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="Journey" class="scroll-mt-20 bg-blue-50 px-6 py-24">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="font-display text-4xl font-extrabold">Journey</h2>
+        <div class="mt-3 h-1.5 w-16 rounded-full bg-amber-400"></div>
+
+        <ol class="mt-12 space-y-10 border-l-4 border-blue-300 pl-8">
+          <li class="relative">
+            <span class="absolute -left-[2.8rem] top-1 size-5 rounded-full border-4 border-blue-50 bg-blue-600"></span>
+            <p class="text-sm font-semibold text-blue-700">Year (add yours)</p>
+            <h3 class="font-display text-xl font-semibold">Wrote my first line of HTML</h3>
+            <p class="mt-1 text-slate-600">Tell the story of how you got started.</p>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[2.8rem] top-1 size-5 rounded-full border-4 border-blue-50 bg-blue-600"></span>
+            <p class="text-sm font-semibold text-blue-700">Year (add yours)</p>
+            <h3 class="font-display text-xl font-semibold">Built my first webpage</h3>
+            <p class="mt-1 text-slate-600">Share what you made and what you learned.</p>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[2.8rem] top-1 size-5 rounded-full border-4 border-blue-50 bg-blue-600"></span>
+            <p class="text-sm font-semibold text-blue-700">Now</p>
+            <h3 class="font-display text-xl font-semibold">Learning Tailwind and Django</h3>
+            <p class="mt-1 text-slate-600">Building this portfolio and getting ready for bigger projects.</p>
+          </li>
+          <li class="relative">
+            <span class="absolute -left-[2.8rem] top-1 size-5 rounded-full border-4 border-blue-50 bg-amber-400"></span>
+            <p class="text-sm font-semibold text-blue-700">Next</p>
+            <h3 class="font-display text-xl font-semibold">Build real websites for real people</h3>
+            <p class="mt-1 text-slate-600">Your goal for the future goes here.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <section id="Contact" class="scroll-mt-20 bg-blue-500 px-6 py-24 text-white">
+      <div class="mx-auto max-w-3xl text-center">
+        <h2 class="font-display text-4xl font-extrabold md:text-5xl">Let's build something together.</h2>
+        <p class="mx-auto mt-5 max-w-lg text-lg text-blue-100">Have a question or an idea? Send me a message and I'll get back to you.</p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a href="mailto:Rafaelbornales181@gmail.com" class="rounded-full bg-amber-400 px-6 py-3 font-semibold text-blue-800 hover:bg-amber-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Email me</a>
+          <a href="#" class="rounded-full border-2 border-white px-6 py-3 font-semibold hover:bg-white hover:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">GitHub</a>
+          <a href="#" class="rounded-full border-2 border-white px-6 py-3 font-semibold hover:bg-white hover:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Facebook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="bg-blue-800 px-6 pb-8 text-center text-sm text-white">
+    <p class="border-t border-white/15 pt-6">&copy; 2026 Rafael Pica</p>
+    <p class="font-hand mt-2 text-3xl">Rafael</p>
+  </footer>
+
+  <section id="exhibit-visit" aria-labelledby="ev-title" class="scroll-mt-20 bg-white px-6 py-24">
+      <div class="mx-auto max-w-5xl">
+        <h2 id="ev-title" class="font-display text-4xl font-extrabold">Exhibit Visit</h2>
+        <div class="mt-3 h-1.5 w-16 rounded-full bg-amber-400"></div>
+        <p class="mt-6 mb-10 max-w-prose text-lg text-slate-600">
+          I attended the 3rd year project exhibit. These photos show where I was and what I saw.
+        </p>
+
+        <div class="mb-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <figure>
+            <div class="aspect-[4/3] overflow-hidden rounded-2xl bg-blue-100">
+              <img src="images/exhibit-1.jpg" alt="Me standing at the exhibit" class="h-full w-full object-cover">
+            </div>
+            <figcaption class="mt-2 text-sm text-slate-600">caption</figcaption>
+          </figure>
+
+          <figure>
+            <div class="aspect-[4/3] overflow-hidden rounded-2xl bg-blue-100">
+              <img src="images/exhibit-2.jpg" alt="Our group presenting our project" class="h-full w-full object-cover">
+            </div>
+            <figcaption class="mt-2 text-sm text-slate-600">caption</figcaption>
+          </figure>
+
+          <figure>
+            <div class="aspect-[4/3] overflow-hidden rounded-2xl bg-blue-100">
+              <img src="images/exhibit-3.jpg" alt="A project from another group" class="h-full w-full object-cover">
+            </div>
+            <figcaption class="mt-2 text-sm text-slate-600">caption</figcaption>
+          </figure>
+        </div>
+
+        <div>
+          <h3 class="mb-3 border-l-4 border-amber-400 pl-3 font-display text-xl font-semibold">My story</h3>
+          <p class="max-w-[68ch] leading-relaxed text-slate-600">
+            Visiting the exhibit showed me how much my classmates built in one semester.
+            The project I enjoyed the most was [project name], because [your reason].
+            What surprised me was [something you learned or found surprising].
+            I also learned that [lesson about teamwork, design, or coding].
+            Seeing real visitors try our website helped me notice [something you noticed].
+            When I reach 3rd year, I would like to build [your idea], because [your reason].
+          </p>
+        </div>
+      </div>
+    </section>
+
+</body>
+</html>
